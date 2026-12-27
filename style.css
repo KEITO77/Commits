@@ -52,7 +52,7 @@ nav a:hover {
     min-height: 550px;
     display: flex;
     align-items: center;
-    padding: 70px 10%;
+    padding: 90px 10%;
     background:
         linear-gradient(90deg, #080e19 15%, #080e19dd 50%, transparent),
         url('https://placehold.co/1400x700/29151d/ffffff?text=BEATRIX+HERO+ART')
