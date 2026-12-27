@@ -138,11 +138,11 @@ h2 {
 }
 
 .skill-card {
-    padding: 25px;
+    padding: 26px;
     background: #111e30;
     border: 1px solid #382832;
     border-radius: 8px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 
 .skill-card:hover {
