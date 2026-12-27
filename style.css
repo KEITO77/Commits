@@ -127,7 +127,8 @@ h2 {
 }
 
 .profile-info p {
-    color: #c2ccdb;
+       color: #c2ccdb;
+    line-height: 1.8;
 }
 
 .skill-container {
