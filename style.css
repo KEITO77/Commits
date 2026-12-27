@@ -83,7 +83,7 @@ nav a:hover {
     display: inline-block;
     background: #e84b55;
     color: white;
-    padding: 13px 25px;
+    padding: 15px 27px;
     text-decoration: none;
     font-weight: bold;
     border-radius: 4px;
@@ -173,7 +173,7 @@ footer {
     }
 
     nav {
-        gap: 15px;
+        gap: 25px;
     }
 
     .hero {
