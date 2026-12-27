@@ -69,6 +69,7 @@ nav a:hover {
     font-family: 'Orbitron', sans-serif;
     font-size: clamp(55px, 10vw, 100px);
     color: #e84b55;
+    letter-spacing: 3px;
 }
 
 .hero h3 {
