@@ -96,10 +96,11 @@ nav a:hover {
 .btn:hover {
     background: #ff6873;
     transform: translateY(-3px);
+    box-shadow: 0 5px 15px #e84b5550;
 }
 
 .profile, .skills {
-    padding: 75px 10%;
+    padding: 80px 15%;
 }
 
 h2 {
